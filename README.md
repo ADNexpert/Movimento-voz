@@ -1,16 +1,41 @@
-# amparo
+# 💜 Movimento Voz
 
-A new Flutter project.
+Aplicativo para dar voz a mulheres e crianças em situações de abuso e violência.
 
-## Getting Started
+## 🌟 Funcionalidades
 
-This project is a starting point for a Flutter application.
+- **Emergência SOS**: Ligação rápida para 190
+- **Contatos de Emergência**: 190, 180, SAMU, Delegacias
+- **Seus Direitos**: Lei Maria da Penha, ECA, Medidas Protetivas
+- **Locais de Apoio**: CRAS, CREAS, Defensoria Pública, CRAM
+- **Atendimento por IA**: WhatsApp 24h com assistente virtual
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Deploy
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Este app está pronto para deploy em:
+- GitHub Pages
+- Vercel
+- Firebase Hosting
+- Netlify
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Veja instruções completas em `HOSPEDAGEM_GUIA.md`
+
+## 📱 Tecnologias
+
+- Flutter 3.35.4
+- Dart 3.9.2
+- Material Design 3
+
+## 🎨 Design
+
+- Paleta minimalista
+- Cor principal: Marsala (#8B4F5B)
+- Fundo branco clean
+
+## 📞 Contato
+
+WhatsApp: +55 65 99940-3719
+
+---
+
+**Desenvolvido com 💜 para apoiar quem precisa de voz**
